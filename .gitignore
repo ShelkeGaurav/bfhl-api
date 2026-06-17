@@ -1,0 +1,13 @@
+target/
+
+.idea/
+.vscode/
+
+*.iml
+
+logs/
+*.log
+
+.DS_Store
+
+.mvn/
